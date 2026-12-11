@@ -1,0 +1,7736 @@
+{
+  "pagina": 1,
+  "total_paginas": 1,
+  "pedidos": [
+    {
+      "pedido_id": "WEB-10001",
+      "creado_en": "2026-11-07T03:12:24Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.vargas35@outlook.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10002",
+      "creado_en": "2026-11-26T07:22:08Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.diaz96@hotmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10003",
+      "creado_en": "2026-11-29T16:38:38Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.castro11@yahoo.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10004",
+      "creado_en": "2026-11-12T01:30:25Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.jimenez65@gmail.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10005",
+      "creado_en": "2026-11-13T01:06:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.castro6@gmail.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10006",
+      "creado_en": "2026-11-25T12:30:12Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.GOMEZ62@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10007",
+      "creado_en": "2026-11-21T03:48:38Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.castro6@gmail.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10008",
+      "creado_en": "2026-11-27T19:21:13Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.jimenez65@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10009",
+      "creado_en": "2026-11-09T03:52:15Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANA.CASTRO14@YAHOO.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10010",
+      "creado_en": "2026-11-08T12:11:25Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.ramirez60@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10011",
+      "creado_en": "2026-11-03T10:46:17Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.diaz38@yahoo.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10012",
+      "creado_en": "2026-11-24T08:04:04Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "diego.ortiz3@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10013",
+      "creado_en": "2026-11-12T05:03:30Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SEBASTIAN.MARTINEZ48@OUTLOOK.COM",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10014",
+      "creado_en": "2026-11-04T04:46:42Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.PEREZ76@HOTMAIL.COM",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10015",
+      "creado_en": "2026-11-21T14:25:02Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "sara.torres3@yahoo.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 45.38
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 22.68
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10016",
+      "creado_en": "2026-11-05T14:41:24Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.ramirez32@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10017",
+      "creado_en": "2026-11-21T21:36:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado6058@hotmail.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10018",
+      "creado_en": "2026-11-21T10:11:14Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.DIAZ38@YAHOO.COM",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10019",
+      "creado_en": "2026-11-19T20:29:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO8863@GMAIL.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10020",
+      "creado_en": "2026-11-19T14:37:28Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado2458@yahoo.com",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10021",
+      "creado_en": "2026-11-23T07:30:12Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.torres79@gmail.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10022",
+      "creado_en": "2026-11-08T10:13:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "sebastian.diaz98@yahoo.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10023",
+      "creado_en": "2026-11-07T13:19:15Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado6144@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10024",
+      "creado_en": "2026-11-25T08:55:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado5786@hotmail.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10025",
+      "creado_en": "2026-11-27T22:54:16Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "VALENTINA.ORTIZ66@OUTLOOK.COM",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10026",
+      "creado_en": "2026-11-19T10:32:26Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.rojas68@yahoo.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10027",
+      "creado_en": "2026-11-15T04:03:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.rojas68@yahoo.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10028",
+      "creado_en": "2026-11-12T10:30:51Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "TOMAS.MARTINEZ85@OUTLOOK.COM",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 189.23
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 340.64
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10029",
+      "creado_en": "2026-11-24T19:14:36Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "VALENTINA.RAMIREZ32@OUTLOOK.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10030",
+      "creado_en": "2026-11-11T12:55:22Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANA.CASTRO89@YAHOO.COM",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10031",
+      "creado_en": "2026-11-23T11:35:19Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.rojas97@yahoo.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10032",
+      "creado_en": "2026-11-10T05:12:53Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANA.ROJAS10@HOTMAIL.COM",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10033",
+      "creado_en": "2026-11-04T00:19:14Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.lopez12@hotmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10034",
+      "creado_en": "2026-11-02T04:56:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.diaz49@outlook.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10035",
+      "creado_en": "2026-11-02T04:14:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.torres82@yahoo.com",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10036",
+      "creado_en": "2026-11-24T05:12:12Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.castro6@gmail.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10037",
+      "creado_en": "2026-11-07T06:56:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.MARTINEZ66@OUTLOOK.COM",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10038",
+      "creado_en": "2026-11-15T13:09:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.torres61@outlook.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10039",
+      "creado_en": "2026-11-30T07:47:37Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz60@yahoo.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10040",
+      "creado_en": "2026-11-02T04:34:18Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.lopez12@hotmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10041",
+      "creado_en": "2026-11-22T04:18:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado1958@yahoo.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10042",
+      "creado_en": "2026-11-26T19:59:55Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.GOMEZ62@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10043",
+      "creado_en": "2026-11-06T04:20:38Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.sanchez73@hotmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10044",
+      "creado_en": "2026-11-08T20:12:28Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "laura.rodriguez9@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 223.64
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10045",
+      "creado_en": "2026-11-17T01:15:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "sara.moreno14@hotmail.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10046",
+      "creado_en": "2026-11-30T07:38:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.sanchez43@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10047",
+      "creado_en": "2026-11-13T23:16:15Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "DIEGO.SANCHEZ71@HOTMAIL.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 83.57
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 15.17
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10048",
+      "creado_en": "2026-11-11T21:51:16Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.sanchez49@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10049",
+      "creado_en": "2026-11-10T09:28:56Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado1303@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10050",
+      "creado_en": "2026-11-28T11:39:43Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "tomas.sanchez75@hotmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 10.15
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 45.77
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10051",
+      "creado_en": "2026-11-13T13:40:42Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.castro94@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10052",
+      "creado_en": "2026-11-19T04:01:26Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "mateo.lopez29@hotmail.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 83.76
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 1396.33
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 83.76
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10053",
+      "creado_en": "2026-11-30T13:13:02Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.castro94@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10054",
+      "creado_en": "2026-11-27T19:46:18Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SANTIAGO.PEREZ45@OUTLOOK.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10055",
+      "creado_en": "2026-11-24T03:14:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.ROJAS33@GMAIL.COM",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10056",
+      "creado_en": "2026-11-06T04:06:53Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.rodriguez9@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10057",
+      "creado_en": "2026-11-10T00:06:48Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.ramirez81@gmail.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10058",
+      "creado_en": "2026-11-27T21:00:02Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.sanchez21@gmail.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10059",
+      "creado_en": "2026-11-13T20:25:18Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado7542@outlook.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10060",
+      "creado_en": "2026-11-23T13:51:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "CARLOS.LOPEZ45@OUTLOOK.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10061",
+      "creado_en": "2026-11-18T06:50:07Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.diaz49@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10062",
+      "creado_en": "2026-11-20T08:36:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.garcia5@outlook.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10063",
+      "creado_en": "2026-11-23T23:10:45Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.vargas91@gmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10064",
+      "creado_en": "2026-11-07T03:00:20Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.rojas97@yahoo.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10065",
+      "creado_en": "2026-11-25T19:03:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "carlos.vargas12@outlook.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10066",
+      "creado_en": "2026-11-29T16:39:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANDRES.TORRES40@YAHOO.COM",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10067",
+      "creado_en": "2026-11-14T17:19:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "LAURA.RODRIGUEZ9@GMAIL.COM",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10068",
+      "creado_en": "2026-11-04T21:34:54Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.sanchez19@gmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10069",
+      "creado_en": "2026-11-16T12:06:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.ortiz57@outlook.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10070",
+      "creado_en": "2026-11-14T03:29:58Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "diego.garcia38@hotmail.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10071",
+      "creado_en": "2026-11-23T23:09:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.ortiz57@outlook.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10072",
+      "creado_en": "2026-11-07T09:39:32Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.garcia5@outlook.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10073",
+      "creado_en": "2026-11-28T19:01:28Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.MORENO64@GMAIL.COM",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10074",
+      "creado_en": "2026-11-16T00:35:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "isabela.garcia36@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10075",
+      "creado_en": "2026-11-17T06:51:38Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.TORRES75@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10076",
+      "creado_en": "2026-11-13T09:49:37Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "PAULA.GOMEZ62@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 30.37
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 48.1
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 30.37
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10077",
+      "creado_en": "2026-11-06T12:08:29Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.LOPEZ29@HOTMAIL.COM",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10078",
+      "creado_en": "2026-11-12T16:06:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.diaz83@gmail.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10079",
+      "creado_en": "2026-11-27T17:35:15Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.MORENO64@GMAIL.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10080",
+      "creado_en": "2026-11-01T04:59:28Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.VARGAS27@OUTLOOK.COM",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10081",
+      "creado_en": "2026-11-30T11:24:18Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz60@yahoo.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10082",
+      "creado_en": "2026-11-25T15:58:46Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado2938@yahoo.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10083",
+      "creado_en": "2026-11-14T11:56:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SANTIAGO.GARCIA97@GMAIL.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10084",
+      "creado_en": "2026-11-14T17:57:59Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DIEGO.LOPEZ52@YAHOO.COM",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10085",
+      "creado_en": "2026-11-20T13:55:30Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz86@gmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10086",
+      "creado_en": "2026-11-30T20:41:42Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "VALENTINA.RAMIREZ32@OUTLOOK.COM",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10087",
+      "creado_en": "2026-11-14T10:10:06Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.garcia97@gmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10088",
+      "creado_en": "2026-11-04T05:44:53Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado1923@gmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10089",
+      "creado_en": "2026-11-21T14:31:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.ortiz50@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10090",
+      "creado_en": "2026-11-22T10:35:20Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.sanchez73@hotmail.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10091",
+      "creado_en": "2026-11-11T15:23:39Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "FELIPE.MORENO57@YAHOO.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10092",
+      "creado_en": "2026-11-16T07:48:23Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.jimenez13@hotmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10093",
+      "creado_en": "2026-11-07T08:18:54Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO4328@GMAIL.COM",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10094",
+      "creado_en": "2026-11-14T02:55:50Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JULIAN.PEREZ56@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10095",
+      "creado_en": "2026-11-12T05:30:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "FELIPE.MARTINEZ13@YAHOO.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10096",
+      "creado_en": "2026-11-15T22:19:26Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.munoz39@outlook.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10097",
+      "creado_en": "2026-11-07T09:17:55Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "sebastian.castro60@gmail.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10098",
+      "creado_en": "2026-11-07T12:08:37Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.sanchez89@hotmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10099",
+      "creado_en": "2026-11-02T17:38:35Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.martinez54@hotmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10100",
+      "creado_en": "2026-11-18T19:26:42Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.CASTRO11@YAHOO.COM",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10101",
+      "creado_en": "2026-11-06T17:58:56Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.martinez81@outlook.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10102",
+      "creado_en": "2026-11-06T04:04:28Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.torres76@yahoo.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10103",
+      "creado_en": "2026-11-01T10:48:37Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.gomez62@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10104",
+      "creado_en": "2026-11-17T03:05:11Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "VALENTINA.RAMIREZ32@OUTLOOK.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10105",
+      "creado_en": "2026-11-27T17:05:17Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado6514@gmail.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10106",
+      "creado_en": "2026-11-18T13:59:27Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "juan.martinez66@outlook.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10107",
+      "creado_en": "2026-11-01T23:47:07Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "natalia.jimenez97@yahoo.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 17.33
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10108",
+      "creado_en": "2026-11-10T04:41:55Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SANTIAGO.MORENO73@HOTMAIL.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10109",
+      "creado_en": "2026-11-02T04:19:13Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.torres40@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10110",
+      "creado_en": "2026-11-07T22:22:32Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.lopez29@hotmail.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10111",
+      "creado_en": "2026-11-18T10:55:48Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.DIAZ99@YAHOO.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10112",
+      "creado_en": "2026-11-08T18:31:36Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "santiago.torres61@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 335.48
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 298.2
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10113",
+      "creado_en": "2026-11-30T07:30:31Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.ramirez32@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10114",
+      "creado_en": "2026-11-06T16:05:24Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "VALENTINA.SANCHEZ89@HOTMAIL.COM",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10115",
+      "creado_en": "2026-11-21T06:21:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO5908@YAHOO.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10116",
+      "creado_en": "2026-11-05T15:13:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.diaz49@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10117",
+      "creado_en": "2026-11-08T18:20:50Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.rodriguez5@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10118",
+      "creado_en": "2026-11-25T21:55:38Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.munoz49@gmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10119",
+      "creado_en": "2026-11-27T10:34:47Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado3224@yahoo.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10120",
+      "creado_en": "2026-11-27T08:49:46Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.VARGAS18@YAHOO.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10121",
+      "creado_en": "2026-11-17T07:46:14Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.diaz59@outlook.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10122",
+      "creado_en": "2026-11-12T06:32:52Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.hernandez82@yahoo.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10123",
+      "creado_en": "2026-11-02T08:04:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.garcia97@gmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10124",
+      "creado_en": "2026-11-01T01:45:44Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.ORTIZ50@OUTLOOK.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10125",
+      "creado_en": "2026-11-23T19:19:06Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado3366@hotmail.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10126",
+      "creado_en": "2026-11-12T02:31:53Z",
+      "estado": "cancelado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "TOMAS.JIMENEZ86@OUTLOOK.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 10.07
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 176.61
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 15.12
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10127",
+      "creado_en": "2026-11-13T16:27:06Z",
+      "estado": "cancelado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "NATALIA.ROJAS87@HOTMAIL.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 303.94
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 30.37
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 83.57
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10128",
+      "creado_en": "2026-11-25T07:25:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANA.ROJAS10@HOTMAIL.COM",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10129",
+      "creado_en": "2026-11-11T00:03:06Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.rojas10@hotmail.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10130",
+      "creado_en": "2026-11-03T06:48:49Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "VALENTINA.ORTIZ66@OUTLOOK.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 17.44
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10131",
+      "creado_en": "2026-11-17T15:56:04Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "MATEO.LOPEZ57@HOTMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 734.52
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 177.28
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10132",
+      "creado_en": "2026-11-19T05:35:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado2120@yahoo.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10133",
+      "creado_en": "2026-11-06T11:09:05Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.VARGAS27@OUTLOOK.COM",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10134",
+      "creado_en": "2026-11-26T15:56:11Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MARIANA.RODRIGUEZ5@OUTLOOK.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10135",
+      "creado_en": "2026-11-15T19:52:19Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.diaz84@yahoo.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10136",
+      "creado_en": "2026-11-05T03:06:36Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.castro94@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10137",
+      "creado_en": "2026-11-25T22:18:46Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "juan.perez70@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10138",
+      "creado_en": "2026-11-17T16:17:19Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.diaz84@yahoo.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10139",
+      "creado_en": "2026-11-28T18:08:05Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.DIAZ38@YAHOO.COM",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10140",
+      "creado_en": "2026-11-18T08:32:27Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "paula.rojas33@gmail.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 98.37
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 731.65
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 176.59
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10141",
+      "creado_en": "2026-11-06T02:10:12Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.martinez81@outlook.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10142",
+      "creado_en": "2026-11-25T06:00:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.ramirez16@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10143",
+      "creado_en": "2026-11-17T16:36:49Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "MARIANA.LOPEZ25@HOTMAIL.COM",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 48.1
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10144",
+      "creado_en": "2026-11-21T04:52:15Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.LOPEZ57@HOTMAIL.COM",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10145",
+      "creado_en": "2026-11-10T17:53:05Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado9972@yahoo.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10146",
+      "creado_en": "2026-11-17T08:43:14Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "carlos.jimenez24@gmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10147",
+      "creado_en": "2026-11-29T02:20:05Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.diaz83@gmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10148",
+      "creado_en": "2026-11-07T20:16:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.VARGAS27@OUTLOOK.COM",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10149",
+      "creado_en": "2026-11-11T12:36:38Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.diaz59@outlook.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10150",
+      "creado_en": "2026-11-09T20:46:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "juan.ramirez38@outlook.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10151",
+      "creado_en": "2026-11-30T09:00:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado7407@hotmail.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10152",
+      "creado_en": "2026-11-15T07:50:58Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "carlos.lopez45@outlook.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10153",
+      "creado_en": "2026-11-03T05:39:06Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado3285@outlook.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10154",
+      "creado_en": "2026-11-10T21:55:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.VARGAS18@YAHOO.COM",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10155",
+      "creado_en": "2026-11-02T02:08:35Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "tomas.jimenez86@outlook.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 29.81
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 82.02
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 223.75
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10156",
+      "creado_en": "2026-11-21T08:34:45Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.rodriguez46@outlook.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10157",
+      "creado_en": "2026-11-21T05:57:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado7864@hotmail.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10158",
+      "creado_en": "2026-11-12T15:46:47Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.torres40@yahoo.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10159",
+      "creado_en": "2026-11-03T15:26:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.castro94@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10160",
+      "creado_en": "2026-11-17T12:54:26Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.martinez31@hotmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10161",
+      "creado_en": "2026-11-29T14:56:26Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO8241@OUTLOOK.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10162",
+      "creado_en": "2026-11-01T01:26:59Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.ramirez60@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10163",
+      "creado_en": "2026-11-10T01:19:46Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.garcia11@hotmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10164",
+      "creado_en": "2026-11-27T08:38:47Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.garcia5@outlook.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10165",
+      "creado_en": "2026-11-26T09:41:52Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SANTIAGO.MORENO73@HOTMAIL.COM",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10166",
+      "creado_en": "2026-11-28T21:27:14Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.martinez93@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10167",
+      "creado_en": "2026-11-13T08:55:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.rodriguez2@gmail.com",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10168",
+      "creado_en": "2026-11-10T06:42:47Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "CAMILA.MORENO36@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 301.01
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 338.64
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 47.64
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10169",
+      "creado_en": "2026-11-23T23:41:55Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.vargas70@gmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10170",
+      "creado_en": "2026-11-27T18:39:38Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "invitado1810@gmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 10.2
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10171",
+      "creado_en": "2026-11-27T03:15:06Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.rodriguez46@outlook.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10172",
+      "creado_en": "2026-11-29T04:48:22Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.vargas70@gmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10173",
+      "creado_en": "2026-11-07T14:21:14Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "mateo.garcia40@outlook.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 17.35
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10174",
+      "creado_en": "2026-11-16T04:49:29Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.lopez40@hotmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10175",
+      "creado_en": "2026-11-27T04:08:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.TORRES79@GMAIL.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10176",
+      "creado_en": "2026-11-02T14:56:26Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "paula.ramirez37@yahoo.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 17.38
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 17.38
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10177",
+      "creado_en": "2026-11-28T16:02:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.sanchez89@hotmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10178",
+      "creado_en": "2026-11-27T03:25:37Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.torres79@gmail.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10179",
+      "creado_en": "2026-11-22T21:22:04Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "CARLOS.JIMENEZ24@GMAIL.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10180",
+      "creado_en": "2026-11-29T09:52:09Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "tomas.vargas91@gmail.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 1397.5
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10181",
+      "creado_en": "2026-11-25T08:57:50Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.munoz39@outlook.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10182",
+      "creado_en": "2026-11-01T00:19:58Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz86@gmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10183",
+      "creado_en": "2026-11-12T02:24:30Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.ramirez16@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10184",
+      "creado_en": "2026-11-03T00:20:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.garcia4@yahoo.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10185",
+      "creado_en": "2026-11-11T15:15:35Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DIEGO.GARCIA38@HOTMAIL.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10186",
+      "creado_en": "2026-11-25T18:31:32Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.TORRES91@HOTMAIL.COM",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10187",
+      "creado_en": "2026-11-14T23:53:23Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz86@gmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10188",
+      "creado_en": "2026-11-15T06:03:52Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.moreno73@hotmail.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10189",
+      "creado_en": "2026-11-08T16:01:49Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "NATALIA.ORTIZ4@HOTMAIL.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 96.9
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 54.65
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10190",
+      "creado_en": "2026-11-19T05:21:16Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.castro89@yahoo.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10191",
+      "creado_en": "2026-11-02T14:26:27Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.martinez13@yahoo.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10192",
+      "creado_en": "2026-11-16T13:44:08Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "TOMAS.MARTINEZ85@OUTLOOK.COM",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10193",
+      "creado_en": "2026-11-19T21:14:11Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "sebastian.ramirez36@outlook.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10194",
+      "creado_en": "2026-11-14T23:05:57Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.ortiz66@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10195",
+      "creado_en": "2026-11-11T13:28:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "isabela.castro22@hotmail.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10196",
+      "creado_en": "2026-11-08T16:16:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANDRES.ROJAS68@YAHOO.COM",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10197",
+      "creado_en": "2026-11-06T20:09:30Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.rodriguez9@gmail.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10198",
+      "creado_en": "2026-11-25T09:10:39Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO7094@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10199",
+      "creado_en": "2026-11-07T18:54:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.ramirez32@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10200",
+      "creado_en": "2026-11-02T13:34:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado8382@yahoo.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10201",
+      "creado_en": "2026-11-29T10:43:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO5771@HOTMAIL.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10202",
+      "creado_en": "2026-11-28T03:55:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANDRES.SANCHEZ18@YAHOO.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10203",
+      "creado_en": "2026-11-02T23:25:48Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado5261@gmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10204",
+      "creado_en": "2026-11-25T15:11:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO3622@GMAIL.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10205",
+      "creado_en": "2026-11-14T14:25:41Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.lopez72@yahoo.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10206",
+      "creado_en": "2026-11-01T16:54:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.munoz49@gmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10207",
+      "creado_en": "2026-11-23T03:36:53Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.DIAZ38@YAHOO.COM",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10208",
+      "creado_en": "2026-11-19T07:11:57Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "CARLOS.LOPEZ45@OUTLOOK.COM",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10209",
+      "creado_en": "2026-11-26T11:57:41Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "santiago.torres61@outlook.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 22.86
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 343.21
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 63.54
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10210",
+      "creado_en": "2026-11-17T17:51:35Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.garcia54@yahoo.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10211",
+      "creado_en": "2026-11-13T05:37:27Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JUAN.PEREZ70@OUTLOOK.COM",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10212",
+      "creado_en": "2026-11-02T14:49:21Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.castro89@yahoo.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10213",
+      "creado_en": "2026-11-07T02:30:29Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "DIEGO.LOPEZ52@YAHOO.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 297.91
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10214",
+      "creado_en": "2026-11-21T02:36:13Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO6601@GMAIL.COM",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10215",
+      "creado_en": "2026-11-24T12:08:27Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO5490@YAHOO.COM",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10216",
+      "creado_en": "2026-11-04T14:51:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.vargas91@gmail.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10217",
+      "creado_en": "2026-11-03T11:44:14Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO6810@GMAIL.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10218",
+      "creado_en": "2026-11-17T14:31:58Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SEBASTIAN.MARTINEZ48@OUTLOOK.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10219",
+      "creado_en": "2026-11-03T16:34:15Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.sanchez89@hotmail.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10220",
+      "creado_en": "2026-11-16T01:27:31Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANDRES.VARGAS83@OUTLOOK.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10221",
+      "creado_en": "2026-11-28T19:03:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "juan.ramirez38@outlook.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10222",
+      "creado_en": "2026-11-07T23:34:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO6253@YAHOO.COM",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10223",
+      "creado_en": "2026-11-22T18:49:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.rojas87@hotmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10224",
+      "creado_en": "2026-11-06T05:55:22Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.ramirez37@yahoo.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10225",
+      "creado_en": "2026-11-29T05:41:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.lopez72@yahoo.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10226",
+      "creado_en": "2026-11-20T22:41:26Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "NATALIA.ORTIZ4@HOTMAIL.COM",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10227",
+      "creado_en": "2026-11-19T11:27:12Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.rojas68@yahoo.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10228",
+      "creado_en": "2026-11-19T07:15:23Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "juan.perez70@outlook.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 55.83
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 228.47
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10229",
+      "creado_en": "2026-11-23T01:26:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado3352@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10230",
+      "creado_en": "2026-11-28T04:25:18Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.ortiz30@outlook.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10231",
+      "creado_en": "2026-11-07T08:27:05Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz86@gmail.com",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10232",
+      "creado_en": "2026-11-10T22:05:27Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.perez56@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10233",
+      "creado_en": "2026-11-22T12:33:23Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.hernandez82@yahoo.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10234",
+      "creado_en": "2026-11-27T08:56:27Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.moreno64@gmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10235",
+      "creado_en": "2026-11-02T05:18:35Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.PEREZ76@HOTMAIL.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10236",
+      "creado_en": "2026-11-26T06:32:52Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.sanchez89@hotmail.com",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10237",
+      "creado_en": "2026-11-24T07:24:53Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "daniela.hernandez82@yahoo.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 55.51
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 10.07
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 189.29
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10238",
+      "creado_en": "2026-11-20T10:14:32Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO6127@YAHOO.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10239",
+      "creado_en": "2026-11-19T07:30:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DIEGO.TORRES98@GMAIL.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10240",
+      "creado_en": "2026-11-02T12:46:24Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.ortiz66@outlook.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10241",
+      "creado_en": "2026-11-25T07:25:35Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "invitado2100@outlook.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 98.62
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 63.21
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10242",
+      "creado_en": "2026-11-19T03:00:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "SEBASTIAN.RAMIREZ36@OUTLOOK.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10243",
+      "creado_en": "2026-11-02T10:57:02Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.ramirez63@hotmail.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10244",
+      "creado_en": "2026-11-01T12:30:44Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "carlos.jimenez24@gmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 29.73
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 173.53
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 114.03
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10245",
+      "creado_en": "2026-11-01T16:28:32Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.diaz99@yahoo.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10246",
+      "creado_en": "2026-11-14T06:19:43Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.vargas82@yahoo.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10247",
+      "creado_en": "2026-11-19T04:08:53Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DIEGO.SANCHEZ71@HOTMAIL.COM",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10248",
+      "creado_en": "2026-11-06T01:48:04Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.garcia5@outlook.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10249",
+      "creado_en": "2026-11-19T05:49:53Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.ortiz70@hotmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10250",
+      "creado_en": "2026-11-25T07:29:05Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.vargas91@gmail.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10251",
+      "creado_en": "2026-11-01T06:45:44Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "isabela.rojas72@hotmail.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 719.0
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10252",
+      "creado_en": "2026-11-23T00:07:18Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.sanchez18@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10253",
+      "creado_en": "2026-11-27T17:28:12Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.diaz60@yahoo.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10254",
+      "creado_en": "2026-11-15T23:34:07Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "isabela.castro22@hotmail.com",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 303.19
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 22.72
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 732.75
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10255",
+      "creado_en": "2026-11-29T18:58:46Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "NATALIA.RAMIREZ60@OUTLOOK.COM",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 63.5
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 45.71
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10256",
+      "creado_en": "2026-11-14T20:19:02Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.JIMENEZ65@GMAIL.COM",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10257",
+      "creado_en": "2026-11-18T05:41:55Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.perez90@outlook.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10258",
+      "creado_en": "2026-11-19T05:41:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "NATALIA.GARCIA4@YAHOO.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10259",
+      "creado_en": "2026-11-28T03:10:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANA.CASTRO89@YAHOO.COM",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10260",
+      "creado_en": "2026-11-30T13:12:43Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO5334@OUTLOOK.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10261",
+      "creado_en": "2026-11-06T00:47:47Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "TOMAS.JIMENEZ86@OUTLOOK.COM",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 39900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10262",
+      "creado_en": "2026-11-08T14:23:15Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "sara.moreno14@hotmail.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10263",
+      "creado_en": "2026-11-01T04:58:48Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.garcia11@hotmail.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10264",
+      "creado_en": "2026-11-23T17:52:28Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.martinez18@yahoo.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 1,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10265",
+      "creado_en": "2026-11-16T07:33:23Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mateo.lopez29@hotmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10266",
+      "creado_en": "2026-11-26T14:38:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.ramirez81@gmail.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10267",
+      "creado_en": "2026-11-30T21:57:11Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.jimenez65@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10268",
+      "creado_en": "2026-11-13T02:29:59Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "FELIPE.MORENO65@YAHOO.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10269",
+      "creado_en": "2026-11-24T15:55:25Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.torres76@yahoo.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10270",
+      "creado_en": "2026-11-08T08:33:11Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.sanchez43@outlook.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10271",
+      "creado_en": "2026-11-07T19:05:09Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "INVITADO7593@GMAIL.COM",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 62.04
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 297.91
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10272",
+      "creado_en": "2026-11-26T09:47:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.vargas18@yahoo.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10273",
+      "creado_en": "2026-11-16T10:09:57Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "valentina.sanchez72@outlook.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 17.73
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 735.35
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 342.3
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10274",
+      "creado_en": "2026-11-10T00:21:39Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO3479@GMAIL.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 2,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10275",
+      "creado_en": "2026-11-20T03:39:16Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.LOPEZ29@HOTMAIL.COM",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10276",
+      "creado_en": "2026-11-08T20:59:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.moreno65@yahoo.com",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10277",
+      "creado_en": "2026-11-30T23:41:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.vargas91@gmail.com",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10278",
+      "creado_en": "2026-11-22T06:30:42Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "LAURA.RODRIGUEZ40@OUTLOOK.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 45.47
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 30.31
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10279",
+      "creado_en": "2026-11-02T07:26:05Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "mateo.sanchez21@gmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 37.27
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 114.35
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10280",
+      "creado_en": "2026-11-07T14:02:12Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.moreno36@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10281",
+      "creado_en": "2026-11-14T00:28:47Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "invitado7815@hotmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 45.48
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10282",
+      "creado_en": "2026-11-26T15:40:02Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado6853@gmail.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10283",
+      "creado_en": "2026-11-13T06:16:02Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.diaz76@hotmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10284",
+      "creado_en": "2026-11-24T23:51:06Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "VALENTINA.ORTIZ66@OUTLOOK.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10285",
+      "creado_en": "2026-11-01T01:18:00Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "juan.vargas27@outlook.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10286",
+      "creado_en": "2026-11-05T05:05:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.garcia54@yahoo.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10287",
+      "creado_en": "2026-11-22T08:40:44Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "natalia.ortiz4@hotmail.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 733.03
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 37.89
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10288",
+      "creado_en": "2026-11-10T22:27:45Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.torres40@yahoo.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10289",
+      "creado_en": "2026-11-10T08:54:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "tomas.sanchez75@hotmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10290",
+      "creado_en": "2026-11-20T05:02:43Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "mariana.lopez25@hotmail.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10291",
+      "creado_en": "2026-11-04T03:21:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.martinez93@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10292",
+      "creado_en": "2026-11-02T09:29:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.HERNANDEZ71@YAHOO.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10293",
+      "creado_en": "2026-11-16T23:44:50Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "carlos.vargas12@outlook.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10294",
+      "creado_en": "2026-11-10T12:47:04Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.rodriguez28@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 2,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10295",
+      "creado_en": "2026-11-06T07:20:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "valentina.garcia11@hotmail.com",
+        "ciudad_envio": "Bogota DC"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10296",
+      "creado_en": "2026-11-10T00:08:23Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "julian.diaz83@gmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 97.81
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 62.69
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10297",
+      "creado_en": "2026-11-13T07:02:25Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.rojas7@hotmail.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10298",
+      "creado_en": "2026-11-09T00:39:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.martinez13@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-004",
+          "cantidad": 1,
+          "precio_unitario": 59900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10299",
+      "creado_en": "2026-11-20T08:21:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "isabela.garcia36@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 1,
+          "precio_unitario": 89900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10300",
+      "creado_en": "2026-11-02T19:45:34Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.rojas10@hotmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10301",
+      "creado_en": "2026-11-05T01:20:18Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.diaz59@outlook.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10302",
+      "creado_en": "2026-11-21T17:07:45Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "daniela.martinez31@hotmail.com",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10303",
+      "creado_en": "2026-11-13T05:55:10Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "FELIPE.ORTIZ57@OUTLOOK.COM",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 2,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10304",
+      "creado_en": "2026-11-04T13:53:08Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "MATEO.DIAZ86@GMAIL.COM",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 82.07
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 298.49
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10305",
+      "creado_en": "2026-11-26T02:23:32Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "laura.diaz76@hotmail.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10306",
+      "creado_en": "2026-11-21T02:27:31Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.castro14@yahoo.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10307",
+      "creado_en": "2026-11-03T06:15:37Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "natalia.ortiz4@hotmail.com",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 187.09
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 9.95
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10308",
+      "creado_en": "2026-11-23T14:37:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ISABELA.GARCIA36@YAHOO.COM",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10309",
+      "creado_en": "2026-11-28T22:25:37Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "paula.diaz64@outlook.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 10.15
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10310",
+      "creado_en": "2026-11-09T20:42:35Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.ramirez16@yahoo.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-008",
+          "cantidad": 2,
+          "precio_unitario": 89900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10311",
+      "creado_en": "2026-11-18T08:15:54Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.rodriguez2@gmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 1,
+          "precio_unitario": 39900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10312",
+      "creado_en": "2026-11-23T22:38:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ANA.ROJAS10@HOTMAIL.COM",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 1,
+          "precio_unitario": 249900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10313",
+      "creado_en": "2026-11-11T07:48:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "isabela.garcia36@yahoo.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10314",
+      "creado_en": "2026-11-08T23:34:55Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "TOMAS.JIMENEZ86@OUTLOOK.COM",
+        "ciudad_envio": "Bogotá"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10315",
+      "creado_en": "2026-11-03T13:39:12Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.hernandez53@gmail.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10316",
+      "creado_en": "2026-11-29T19:00:51Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "paula.diaz64@outlook.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10317",
+      "creado_en": "2026-11-11T13:36:44Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "FELIPE.MORENO57@YAHOO.COM",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10318",
+      "creado_en": "2026-11-26T09:15:13Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.moreno36@gmail.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 179900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10319",
+      "creado_en": "2026-11-14T23:32:44Z",
+      "estado": "cancelado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "invitado7527@yahoo.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 48.01
+        },
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 17.67
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10320",
+      "creado_en": "2026-11-26T01:21:39Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "isabela.castro22@hotmail.com",
+        "ciudad_envio": "bogota"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 1,
+          "precio_unitario": 228.8
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 2,
+          "precio_unitario": 45.74
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10321",
+      "creado_en": "2026-11-29T15:17:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "julian.rojas7@hotmail.com",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10322",
+      "creado_en": "2026-11-27T13:53:10Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.ROJAS33@GMAIL.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-009",
+          "cantidad": 2,
+          "precio_unitario": 749900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10323",
+      "creado_en": "2026-11-11T19:31:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "diego.ortiz52@gmail.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 1,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10324",
+      "creado_en": "2026-11-02T18:47:39Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado6137@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10325",
+      "creado_en": "2026-11-10T06:08:08Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "valentina.sanchez89@hotmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 30.08
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10326",
+      "creado_en": "2026-11-11T19:18:35Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "INVITADO4735@OUTLOOK.COM",
+        "ciudad_envio": " BOGOTA "
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 55.16
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 30.08
+        },
+        {
+          "sku": "P-007",
+          "cantidad": 2,
+          "precio_unitario": 10.01
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10327",
+      "creado_en": "2026-11-06T20:10:21Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.torres76@yahoo.com",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10328",
+      "creado_en": "2026-11-07T14:33:41Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.GARCIA61@OUTLOOK.COM",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10329",
+      "creado_en": "2026-11-24T06:44:46Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "felipe.ortiz57@outlook.com",
+        "ciudad_envio": "MEDELLIN"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10330",
+      "creado_en": "2026-11-19T12:12:56Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "natalia.jimenez97@yahoo.com",
+        "ciudad_envio": "B/manga"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10331",
+      "creado_en": "2026-11-02T18:56:09Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "mateo.torres79@gmail.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 721.01
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 2,
+          "precio_unitario": 721.01
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10332",
+      "creado_en": "2026-11-09T10:31:42Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado7530@outlook.com",
+        "ciudad_envio": "CALI"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 1,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10333",
+      "creado_en": "2026-11-01T00:03:24Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "camila.martinez93@yahoo.com",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-002",
+          "cantidad": 2,
+          "precio_unitario": 249900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10334",
+      "creado_en": "2026-11-11T03:09:11Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado5956@outlook.com",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-010",
+          "cantidad": 1,
+          "precio_unitario": 1349900
+        },
+        {
+          "sku": "P-005",
+          "cantidad": 1,
+          "precio_unitario": 329900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10335",
+      "creado_en": "2026-11-30T17:27:01Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "santiago.garcia97@gmail.com",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10336",
+      "creado_en": "2026-11-14T06:02:56Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "MATEO.MUNOZ78@HOTMAIL.COM",
+        "ciudad_envio": "B/quilla"
+      },
+      "items": [
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-011",
+          "cantidad": 1,
+          "precio_unitario": 2899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10337",
+      "creado_en": "2026-11-18T07:01:38Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "ana.martinez18@yahoo.com",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 1,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 899900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10338",
+      "creado_en": "2026-11-05T08:21:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DIEGO.GARCIA38@HOTMAIL.COM",
+        "ciudad_envio": "Bogotá D.C."
+      },
+      "items": [
+        {
+          "sku": "P-017",
+          "cantidad": 1,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-010",
+          "cantidad": 2,
+          "precio_unitario": 1349900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10339",
+      "creado_en": "2026-11-07T11:48:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "TOMAS.MARTINEZ81@OUTLOOK.COM",
+        "ciudad_envio": "medellin"
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10340",
+      "creado_en": "2026-11-19T08:43:01Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "invitado9986@gmail.com",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10341",
+      "creado_en": "2026-11-26T07:05:22Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "INVITADO3292@OUTLOOK.COM",
+        "ciudad_envio": "Bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 219900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10342",
+      "creado_en": "2026-11-02T07:06:36Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "isabela.garcia36@yahoo.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-012",
+          "cantidad": 2,
+          "precio_unitario": 5499900
+        },
+        {
+          "sku": "P-004",
+          "cantidad": 2,
+          "precio_unitario": 59900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10343",
+      "creado_en": "2026-11-24T08:58:43Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DANIELA.HERNANDEZ71@YAHOO.COM",
+        "ciudad_envio": "bucaramanga"
+      },
+      "items": [
+        {
+          "sku": "P-005",
+          "cantidad": 2,
+          "precio_unitario": 329900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10344",
+      "creado_en": "2026-11-06T07:41:49Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "DIEGO.TORRES98@GMAIL.COM",
+        "ciudad_envio": "barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 2,
+          "precio_unitario": 69900
+        },
+        {
+          "sku": "P-020",
+          "cantidad": 2,
+          "precio_unitario": 149900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 2,
+          "precio_unitario": 119900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10345",
+      "creado_en": "2026-11-10T16:13:06Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "NATALIA.ORTIZ4@HOTMAIL.COM",
+        "ciudad_envio": "Medellín"
+      },
+      "items": [
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 30.08
+        },
+        {
+          "sku": "P-003",
+          "cantidad": 2,
+          "precio_unitario": 225.75
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10346",
+      "creado_en": "2026-11-15T17:32:09Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "andres.lopez20@outlook.com",
+        "ciudad_envio": "cali "
+      },
+      "items": [
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        },
+        {
+          "sku": "P-014",
+          "cantidad": 1,
+          "precio_unitario": 699900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10347",
+      "creado_en": "2026-11-08T04:29:46Z",
+      "estado": "cancelado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "PAULA.MORENO64@GMAIL.COM",
+        "ciudad_envio": " Medellin"
+      },
+      "items": [
+        {
+          "sku": "P-001",
+          "cantidad": 1,
+          "precio_unitario": 189900
+        },
+        {
+          "sku": "P-006",
+          "cantidad": 1,
+          "precio_unitario": 119900
+        },
+        {
+          "sku": "P-016",
+          "cantidad": 1,
+          "precio_unitario": 179900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10348",
+      "creado_en": "2026-11-11T08:55:51Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "JULIAN.CASTRO29@GMAIL.COM",
+        "ciudad_envio": "Barranquilla"
+      },
+      "items": [
+        {
+          "sku": "P-015",
+          "cantidad": 2,
+          "precio_unitario": 219900
+        },
+        {
+          "sku": "P-019",
+          "cantidad": 2,
+          "precio_unitario": 459900
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10349",
+      "creado_en": "2026-11-21T14:26:31Z",
+      "estado": "pagado",
+      "moneda": "USD",
+      "cliente": {
+        "email": "julian.perez56@gmail.com",
+        "ciudad_envio": "Cali"
+      },
+      "items": [
+        {
+          "sku": "P-018",
+          "cantidad": 1,
+          "precio_unitario": 17.63
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 55.47
+        },
+        {
+          "sku": "P-015",
+          "cantidad": 1,
+          "precio_unitario": 55.47
+        }
+      ]
+    },
+    {
+      "pedido_id": "WEB-10350",
+      "creado_en": "2026-11-11T15:38:03Z",
+      "estado": "pagado",
+      "moneda": "COP",
+      "cliente": {
+        "email": "juan.torres75@gmail.com",
+        "ciudad_envio": "Santiago de Cali"
+      },
+      "items": [
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-013",
+          "cantidad": 1,
+          "precio_unitario": 1199900
+        },
+        {
+          "sku": "P-017",
+          "cantidad": 2,
+          "precio_unitario": 389900
+        }
+      ]
+    }
+  ]
+}

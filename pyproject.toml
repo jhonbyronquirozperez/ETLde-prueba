@@ -1,0 +1,10 @@
+[project]
+name = "etl-ventas-tecnoandes"
+version = "1.0.0"
+description = "Ejemplo didáctico de una ETL en Python: fuentes sucias -> data warehouse en estrella"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

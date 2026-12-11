@@ -1,0 +1,21 @@
+codigo;descripcion;categoria;precio_lista;costo_unitario
+P-001;Audífonos Bluetooth;Audio;189900;98000
+P-002;Parlante portátil;Audio;249900;131000
+P-003;Barra de sonido;Audio;899900;540000
+P-004;Mouse inalámbrico;Accesorios;59900;24000
+P-005;Teclado mecánico;Accesorios;329900;170000
+P-006;Cargador USB-C 65W;Accesorios;119900;52000
+P-007;Cable HDMI 2m;Accesorios;39900;11000
+P-008;Base refrigerante portátil;Accesorios;89900;41000
+P-009;Monitor 24 pulgadas;Monitores;749900;510000
+P-010;Monitor 27 pulgadas 2K;Monitores;1349900;920000
+P-011;Portátil 14 pulgadas;Computadores;2899900;2150000
+P-012;Portátil gamer 15 pulgadas;Computadores;5499900;4300000
+P-013;Tablet 10 pulgadas;Computadores;1199900;830000
+P-014;Smartwatch;Wearables;699900;410000
+P-015;Pulsera de actividad;Wearables;219900;115000
+P-016;Cámara web Full HD;Accesorios;179900;88000
+P-017;Disco SSD 1TB;Almacenamiento;389900;245000
+P-018;Memoria USB 128GB;Almacenamiento;69900;28000
+P-019;Router WiFi 6;Redes;459900;270000
+P-020;Repetidor WiFi;Redes;149900;71000
